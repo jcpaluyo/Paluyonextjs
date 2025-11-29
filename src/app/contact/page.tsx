@@ -24,7 +24,7 @@ export default function ContactPage() {
               <h2 className="text-xl font-semibold mb-2">Email</h2>
               <p className="text-gray-600 mb-4">Feel free to send me a message anytime.</p>
               <Button asChild>
-                <a href="mailto:jcpaluyo03@gmail.com">Send Email</a>
+                <a href="mailto:johncarlopaluyo5121@gmail.com">Send Email</a>
               </Button>
             </CardContent>
           </Card>
@@ -36,7 +36,7 @@ export default function ContactPage() {
               <p className="text-gray-600 mb-4">You can also reach me on Facebook Messenger.</p>
               <Button variant="outline" asChild>
                 <a 
-                  href="https://facebook.com" 
+                  href="https://www.facebook.com/john.carlo.paluyo.2025" 
                   target="_blank" 
                   rel="noopener noreferrer"
                 >
@@ -59,7 +59,7 @@ export default function ContactPage() {
               </p>
 
               <Button size="lg" asChild>
-                <a href="mailto:jcpaluyo03@gmail.com">Email Me Directly</a>
+                <a href="mailto:johncarlopaluyo5121@gmail.com">Email Me Directly</a>
               </Button>
             </CardContent>
           </Card>

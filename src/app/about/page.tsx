@@ -26,8 +26,8 @@ export default function AboutPage() {
           <div className="flex-1">
             <h2 className="text-2xl font-semibold mb-3">John Carlo Paluyo</h2>
             <p className="text-gray-700 mb-4 leading-relaxed">
-              I'm a 23-year-old Computer Science student from San Fernando,
-              Camarines Sur. Currently, I’m studying BSCS 2A at Naga College
+              I'm a Computer Science student from San Fernando,
+              Camarines Sur. Currently, I’m studying at Naga College
               Foundation. I’m passionate about programming, web development,
               and exploring technologies that help me grow as a future developer.
             </p>
@@ -59,7 +59,7 @@ export default function AboutPage() {
               <h3 className="text-xl font-semibold mb-2">Education</h3>
               <p className="text-gray-600">
                 Naga College Foundation <br />
-                BSCS 2A — Computer Science <br />
+                Bachelor of Science in Computer Science <br />
                 Passionate about coding and technology.
               </p>
             </CardContent>

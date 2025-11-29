@@ -23,7 +23,7 @@ export default function EducationPage() {
               <p className="text-gray-600 mb-2">Bachelor of Science in Computer Science (BSCS)</p>
               <p className="text-gray-600 mb-2">2nd Year – BSCS 2A</p>
               <p className="text-gray-600">
-                Currently learning programming, web development, data structures,  
+                Currently learning programming, web development, 
                 and exploring technologies that help me grow as a future developer.
               </p>
             </CardContent>
@@ -34,11 +34,7 @@ export default function EducationPage() {
             <CardContent className="p-6">
               <h2 className="text-xl font-semibold mb-2">Senior High School</h2>
               <p className="text-gray-600 mb-2">
-                Science, Technology, Engineering, and Mathematics (STEM)
-              </p>
-              <p className="text-gray-600">
-                Strengthened my foundation in math and science, preparing me  
-                for the core subjects of Computer Science.
+                General Academic Strand (GAS) at Pamukid High Shool
               </p>
             </CardContent>
           </Card>

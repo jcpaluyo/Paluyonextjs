@@ -32,8 +32,10 @@ export default function HobbiesPage() {
             <CardContent className="p-6">
               <h2 className="text-xl font-semibold mb-2">Gaming</h2>
               <p className="text-gray-600">
-                I enjoy playing online games like MU: Dark Epoch and other 
+                I enjoy playing online games like Mobile Legends Bang bang and other 
                 fantasy or strategy games during my free time.
+                I love to play instruments like Piano and Guitar.
+                I also play sports like Chess.
               </p>
             </CardContent>
           </Card>
